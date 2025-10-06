@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syl 7e Handbag - Defining Elegance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom CSS for a deep, rich burgundy (wine) and classic elegance */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+        
+        :root {
+            /* Deep Wine Red/Burgundy */
+            --wine-primary: #660022; 
+            /* Richer shade for hover/accents */
+            --wine-accent: #900033;
+            /* Elegant, soft background */
+            --elegant-bg: #FDFCFB;
+            /* Classic text color */
+            --dark-text: #2c2c2c;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--elegant-bg);
+            color: var(--dark-text);
+        }
+        .product-title {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 0.05em;
+        }
+        .header-bg {
+            background-color: white;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .review-card {
+            background-color: white;
+            border: 1px solid #f0f0f0;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .review-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .button-primary {
+            background-color: var(--wine-primary);
+            color: white;
+            border: 2px solid var(--wine-primary);
+            transition: background-color 0.3s ease, transform 0.2s ease, border-color 0.3s ease;
+        }
+        .button-primary:hover {
+            background-color: var(--wine-accent);
+            border-color: var(--wine-accent);
+            transform: translateY(-1px);
+        }
+        .text-wine {
+            color: var(--wine-primary);
+        }
+        .social-proof-indicator {
+            background-color: #FFF0F5; /* Softest pink */
+            border-left: 5px solid var(--wine-primary);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation (Clean and Minimal) -->
+    <header class="header-bg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-3xl product-title font-extrabold text-wine">SYL 7E</div>
+            <button class="bg-transparent border border-gray-400 text-dark-text px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-100 transition duration-200">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 inline-block mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                </svg>
+                Bag (1)
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Product Section -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="lg:grid lg:grid-cols-2 lg:gap-20">
+
+            <!-- Product Image & Gallery -->
+            <div class="mb-10 lg:mb-0">
+                <!-- Main Product Image (Placeholder) -->
+                <img 
+                    src="https://placehold.co/600x750/660022/FDFCFB?text=Syl+7e+Handbag" 
+                    alt="Syl 7e Handbag in Luxurious Wine"
+                    class="w-full rounded-3xl shadow-2xl shadow-gray-400/50 object-cover h-auto border-4 border-white"
+                >
+
+                <!-- Gallery Thumbnails -->
+                <div class="mt-6 flex space-x-4 overflow-x-auto p-1 justify-center lg:justify-start">
+                    <img class="w-20 h-20 rounded-xl object-cover cursor-pointer border-2 border-wine-primary" 
+                         src="https://placehold.co/80x80/700022/FDFCFB?text=Details" alt="Detail Angle">
+                    <img class="w-20 h-20 rounded-xl object-cover cursor-pointer opacity-80 hover:opacity-100 transition" 
+                         src="https://placehold.co/80x80/800022/FDFCFB?text=Texture" alt="Texture Close-up">
+                    <img class="w-20 h-20 rounded-xl object-cover cursor-pointer opacity-80 hover:opacity-100 transition" 
+                         src="https://placehold.co/80x80/900022/FDFCFB?text=Model" alt="Model Shot">
+                </div>
+            </div>
+
+            <!-- Product Details & E-commerce Functionality -->
+            <div class="flex flex-col justify-between">
+                <div>
+                    <span class="text-md font-semibold uppercase tracking-widest text-gray-500">The Syl Signature Line</span>
+                    <h1 class="product-title text-5xl sm:text-6xl font-extrabold mt-3 text-dark-text leading-tight">
+                        The Syl 7e
+                    </h1>
+                    <h2 class="text-3xl font-light text-wine mt-1">Burgundy Edition</h2>
+                    
+                    <!-- Price and Social Proof Rating -->
+                    <div class="flex items-center space-x-6 mt-6 mb-6 pb-6 border-b border-gray-300">
+                        <p class="text-4xl font-bold text-wine">$1,150</p>
+                        <div class="flex items-center text-yellow-500">
+                            <!-- Five stars icon -->
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <span class="ml-2 text-gray-600 font-medium">4.9 / 5 <span class="text-sm">(1,500+ Reviews)</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Social Proof: Urgency & Demand -->
+                    <div class="social-proof-indicator mb-8 p-4 rounded-xl shadow-inner">
+                        <p class="font-bold text-base flex items-center text-wine">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                            <span class="font-extrabold">Demand Alert:</span> This color is currently trending. 
+                        </p>
+                        <p class="text-xs mt-1 text-gray-600">Join the movement: 3 bags sold in the last hour!</p>
+                    </div>
+                    
+                    <p class="text-gray-700 leading-relaxed mb-8">
+                        The Syl 7e is an icon of **growth** and **elegance**. The rich burgundy tone of this limited edition is sourced from certified Italian tanneries, ensuring a luxurious feel that is built to last. Its structured design transitions seamlessly from the boardroom to the opera, making a powerful brand statement everywhere you go.
+                    </p>
+
+                    <!-- Product Options -->
+                    <div class="space-y-4 mb-10">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Strap Style</label>
+                            <div class="flex space-x-3">
+                                <button class="px-4 py-2 border rounded-full text-sm font-medium bg-wine-primary text-white border-wine-primary">Leather Shoulder</button>
+                                <button class="px-4 py-2 border rounded-full text-sm font-medium border-gray-300 text-dark-text hover:bg-gray-100">Chain Crossbody</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- E-commerce CTA -->
+                <div class="mt-6 pt-6 border-t border-gray-200">
+                    <button id="addToCartBtn" class="w-full button-primary flex items-center justify-center p-4 rounded-xl text-lg font-semibold shadow-lg shadow-wine-primary/40 transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3m0 0v3m0-3h3m-3 0H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        Place Order & Join the Brand
+                    </button>
+                    <p class="text-center text-xs text-gray-500 mt-3">Complimentary express shipping and custom Syl dust bag included.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section: Customer Reviews & Testimonials -->
+        <section id="reviews" class="mt-24 py-12 bg-gray-100 rounded-3xl shadow-inner">
+            <div class="text-center mb-12">
+                <h2 class="product-title text-4xl font-bold text-dark-text">Social Proof: Why Everyone Loves the Syl 7e</h2>
+                <p class="mt-3 text-xl text-gray-600">Verified buyers establishing the Syl 7e as a classic.</p>
+            </div>
+
+            <!-- Review Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-6">
+                <!-- Review 1 -->
+                <div class="review-card p-6 rounded-2xl">
+                    <div class="flex text-yellow-500 mb-3 font-bold">★★★★★</div>
+                    <p class="font-semibold text-lg mb-2 text-dark-text">"Unmatched Quality for a Growth Brand."</p>
+                    <p class="text-sm text-gray-600 italic">"I bought this based on the increasing hype, and it surpassed all expectations. The burgundy color is rich and deep—a true power accessory. It confirms the brand is heading to the top."</p>
+                    <p class="mt-4 text-xs font-medium text-gray-500">- Anya V., San Francisco</p>
+                </div>
+                
+                <!-- Review 2 -->
+                <div class="review-card p-6 rounded-2xl">
+                    <div class="flex text-yellow-500 mb-3 font-bold">★★★★★</div>
+                    <p class="font-semibold text-lg mb-2 text-dark-text">"Elegance Redefined."</p>
+                    <p class="text-sm text-gray-600 italic">"The structure holds its shape perfectly, a sign of true quality construction. This is a competitor killer. Highly recommend the burgundy for a unique, sophisticated statement."</p>
+                    <p class="mt-4 text-xs font-medium text-gray-500">- Julian M., verified purchase</p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card p-6 rounded-2xl">
+                    <div class="flex text-yellow-500 mb-3 font-bold">★★★★★</div>
+                    <p class="font-semibold text-lg mb-2 text-dark-text">"Viral Success is Deserved."</p>
+                    <p class="text-sm text-gray-600 italic">"The Syl 7e is everywhere now, and I understand why. It's truly a beautiful, high-end bag. The deep wine hue is even better in person. Zero regrets about this investment piece."</p>
+                    <p class="mt-4 text-xs font-medium text-gray-500">- Chloe T., style influencer</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-text text-gray-300 mt-16">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8 text-center text-sm">
+            &copy; 2025 Syl 7e Luxury | Crafting the future of elegance.
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript for Add to Cart Simulation -->
+    <script>
+        document.getElementById('addToCartBtn').addEventListener('click', function() {
+            // Simulated notification for a successful e-commerce action
+            const messageBox = document.createElement('div');
+            messageBox.id = 'cart-notification';
+            messageBox.className = 'fixed bottom-5 right-5 p-4 text-white rounded-xl shadow-2xl transition-opacity duration-300 opacity-0 font-semibold';
+            messageBox.style.backgroundColor = 'var(--wine-primary)';
+            messageBox.innerHTML = 'Successfully Added to Bag! Limited stock secured.';
+            
+            document.body.appendChild(messageBox);
+
+            // Show and then hide the notification
+            setTimeout(() => {
+                messageBox.style.opacity = '1';
+            }, 10);
+
+            setTimeout(() => {
+                messageBox.style.opacity = '0';
+                setTimeout(() => messageBox.remove(), 300);
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
